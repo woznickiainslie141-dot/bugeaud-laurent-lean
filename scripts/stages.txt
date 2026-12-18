@@ -1,0 +1,25 @@
+import BLSpectrum
+#print axioms BLSpectrum.universal_lower
+#print axioms BLSpectrum.infinite_order
+#print axioms BLSpectrum.finite_order
+#print axioms BLSpectrum.prescribed_of_typical
+#print axioms BLSpectrum.spectrum_of_local_estimates
+#print axioms BLSpectrum.interpolation_bounds
+#print axioms BLSpectrum.interval_nondivergence
+#print axioms BLSpectrum.frame_lift
+#print axioms BLSpectrum.local_tail
+#print axioms BLSpectrum.typical_evaluation
+#print axioms BLSpectrum.spectrum_of_windows
+#print axioms BLSpectrum.factor_step
+#print axioms BLSpectrum.window_estimates
+#print axioms BLSpectrum.spectrum_of_centers
+#print axioms BLSpectrum.summable_relative
+#print axioms BLSpectrum.ae_regular
+#print axioms BLSpectrum.generic_relation
+#print axioms BLSpectrum.lift_det
+#print axioms BLSpectrum.lift_value
+#print axioms BLSpectrum.gain_positive
+#print axioms BLSpectrum.Counter.relation
+#print axioms BLSpectrum.center_row_bound
+#print axioms BLSpectrum.center_estimates
+#print axioms BLSpectrum.bugeaud_laurent

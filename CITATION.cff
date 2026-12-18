@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this formalization with the exact Git commit that you used."
+title: "The Bugeaud–Laurent spectrum problem for consecutive powers, Lean formalization"
+type: software
+authors:
+  - family-names: Huang
+    given-names: Cheng
+version: "0.1.0"
+license: Apache-2.0
+keywords:
+  - "Diophantine approximation"
+  - "Lean 4"
+  - "Veronese curve"
